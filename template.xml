@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<template xmlns="http://www.w3.org" version="v10.0" name="ILIAS">
+	<style
+		name="Delos"
+		id="default"
+		image_directory="../images"
+		css_file="default"
+		font_directory="../fonts"
+	/>
+</template>
